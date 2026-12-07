@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json.schemastore.org/sarif-1.0.0",
+  "version": "1.0.0",
+  "runs": [
+    {
+      "tool": {
+        "name": "Microsoft (R) Visual C# Compiler",
+        "version": "5.9.0.0",
+        "fileVersion": "5.9.0-1.26529.119 (2ab2854867733112c84ac12c4273d7970ac3afdf)",
+        "semanticVersion": "5.9.0"
+      },
+      "results": [
+      ]
+    }
+  ]
+}

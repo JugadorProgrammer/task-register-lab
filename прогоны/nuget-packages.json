@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "parameters": "--include-transitive",
+  "projects": [
+    {
+      "path": "/workspace/scratch/954d548544fe/dotnet-lab/01-Изделие/TaskRegister/TaskRegister.csproj",
+      "frameworks": [
+        {
+          "framework": "net10.0",
+          "topLevelPackages": [
+            {
+              "id": "Dapper",
+              "requestedVersion": "2.1.100",
+              "resolvedVersion": "2.1.100"
+            },
+            {
+              "id": "Microsoft.Data.Sqlite",
+              "requestedVersion": "10.0.15",
+              "resolvedVersion": "10.0.15"
+            }
+          ],
+          "transitivePackages": [
+            {
+              "id": "Microsoft.Data.Sqlite.Core",
+              "resolvedVersion": "10.0.15"
+            },
+            {
+              "id": "SQLitePCLRaw.bundle_e_sqlite3",
+              "resolvedVersion": "2.1.13"
+            },
+            {
+              "id": "SQLitePCLRaw.core",
+              "resolvedVersion": "2.1.13"
+            },
+            {
+              "id": "SQLitePCLRaw.lib.e_sqlite3",
+              "resolvedVersion": "2.1.13"
+            },
+            {
+              "id": "SQLitePCLRaw.provider.e_sqlite3",
+              "resolvedVersion": "2.1.13"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

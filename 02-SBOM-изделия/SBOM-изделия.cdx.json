@@ -1,0 +1,440 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:351fe8e3-c9b4-4e8f-934a-232c4a354209",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-07T08:26:23Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "authors": [
+            {
+              "name": "CycloneDX"
+            }
+          ],
+          "name": "CycloneDX module for .NET",
+          "version": "6.3.2.0",
+          "externalReferences": [
+            {
+              "url": "https://github.com/CycloneDX/cyclonedx-dotnet",
+              "type": "website"
+            }
+          ]
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:nuget/TaskRegister@1.0.0",
+      "name": "TaskRegister",
+      "version": "1.0.0",
+      "purl": "pkg:nuget/TaskRegister@1.0.0",
+      "authors": [
+        {
+          "name": "Хомченков Илья Максимович"
+        }
+      ],
+      "description": "Реестр задач, HTTP API на ASP.NET Core с локальной базой SQLite.",
+      "properties": [
+        {
+          "name": "GOST:attack_surface",
+          "value": "yes"
+        },
+        {
+          "name": "GOST:security_function",
+          "value": "yes"
+        },
+        {
+          "name": "task-register:target-framework",
+          "value": "net10.0"
+        },
+        {
+          "name": "task-register:dotnet-sdk",
+          "value": "10.0.404"
+        },
+        {
+          "name": "task-register:dotnet-runtime",
+          "value": "10.0.15"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "Хомченков Илья Максимович"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:nuget/Dapper@2.1.100",
+      "authors": [
+        {
+          "name": "Sam Saffron,Marc Gravell,Nick Craver"
+        }
+      ],
+      "name": "Dapper",
+      "version": "2.1.100",
+      "description": "A high performance Micro-ORM supporting SQL Server, MySQL, Sqlite, SqlCE, Firebird etc. Major Sponsor: Dapper Plus from ZZZ Projects.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "990AE1ADF6A337143D37B723D2630C7A63C6421ECCDD4FD4BFC418611F9B244E837D08233FDC754E0CC2F22F6771219D66E29327E1D679D7AA726420A16FDE30"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "copyright": "2019 Stack Exchange, Inc.",
+      "purl": "pkg:nuget/Dapper@2.1.100",
+      "externalReferences": [
+        {
+          "url": "https://dapperlib.dev/",
+          "type": "website"
+        },
+        {
+          "url": "https://github.com/DapperLib/Dapper",
+          "type": "vcs"
+        }
+      ],
+      "properties": [
+        {
+          "name": "GOST:attack_surface",
+          "value": "indirect"
+        },
+        {
+          "name": "GOST:security_function",
+          "value": "no"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:nuget/Microsoft.Data.Sqlite@10.0.15",
+      "authors": [
+        {
+          "name": "Microsoft"
+        }
+      ],
+      "name": "Microsoft.Data.Sqlite",
+      "version": "10.0.15",
+      "description": "Microsoft.Data.Sqlite is a lightweight ADO.NET provider for SQLite.\n\nCommonly Used Types:\nMicrosoft.Data.Sqlite.SqliteCommand\nMicrosoft.Data.Sqlite.SqliteConnection\nMicrosoft.Data.Sqlite.SqliteConnectionStringBuilder\nMicrosoft.Data.Sqlite.SqliteDataReader\nMicrosoft.Data.Sqlite.SqliteException\nMicrosoft.Data.Sqlite.SqliteFactory\nMicrosoft.Data.Sqlite.SqliteParameter\nMicrosoft.Data.Sqlite.SqliteTransaction",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4E3FB3C061CAC816ADE2A424B548CBFEC36015B36335A777680AFD04E312514C5B55FC7F0E1EC7A738DCA027343F1A0B7D79FC97ABF115AE5326B2A70FB841E0"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "copyright": "© Microsoft Corporation. All rights reserved.",
+      "purl": "pkg:nuget/Microsoft.Data.Sqlite@10.0.15",
+      "externalReferences": [
+        {
+          "url": "https://docs.microsoft.com/dotnet/standard/data/sqlite/",
+          "type": "website"
+        },
+        {
+          "url": "https://github.com/dotnet/dotnet",
+          "type": "vcs"
+        }
+      ],
+      "properties": [
+        {
+          "name": "GOST:attack_surface",
+          "value": "indirect"
+        },
+        {
+          "name": "GOST:security_function",
+          "value": "no"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:nuget/Microsoft.Data.Sqlite.Core@10.0.15",
+      "authors": [
+        {
+          "name": "Microsoft"
+        }
+      ],
+      "name": "Microsoft.Data.Sqlite.Core",
+      "version": "10.0.15",
+      "description": "Microsoft.Data.Sqlite is a lightweight ADO.NET provider for SQLite. This package does not include a copy of the native SQLite library.\n\nCommonly Used Types:\nMicrosoft.Data.Sqlite.SqliteCommand\nMicrosoft.Data.Sqlite.SqliteConnection\nMicrosoft.Data.Sqlite.SqliteConnectionStringBuilder\nMicrosoft.Data.Sqlite.SqliteDataReader\nMicrosoft.Data.Sqlite.SqliteException\nMicrosoft.Data.Sqlite.SqliteFactory\nMicrosoft.Data.Sqlite.SqliteParameter\nMicrosoft.Data.Sqlite.SqliteTransaction",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "78691EA2D0824E8C7A5CB1B9B38D8AB6C721265C664C99CF3F396676F23CA1CF10E1BE1E2F8624BBC437F41B73434E3E7ADCDA5B7E186DDA95B132F9CB9CDB18"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "copyright": "© Microsoft Corporation. All rights reserved.",
+      "purl": "pkg:nuget/Microsoft.Data.Sqlite.Core@10.0.15",
+      "externalReferences": [
+        {
+          "url": "https://docs.microsoft.com/dotnet/standard/data/sqlite/",
+          "type": "website"
+        },
+        {
+          "url": "https://github.com/dotnet/dotnet",
+          "type": "vcs"
+        }
+      ],
+      "properties": [
+        {
+          "name": "GOST:attack_surface",
+          "value": "indirect"
+        },
+        {
+          "name": "GOST:security_function",
+          "value": "no"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:nuget/SQLitePCLRaw.bundle_e_sqlite3@2.1.13",
+      "authors": [
+        {
+          "name": "Eric Sink"
+        }
+      ],
+      "name": "SQLitePCLRaw.bundle_e_sqlite3",
+      "version": "2.1.13",
+      "description": "This 'batteries-included' bundle brings in SQLitePCLRaw.core and the necessary stuff for certain common use cases.  Call SQLitePCL.Batteries.Init().  Policy of this bundle: e_sqlite3 included",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "B1E7FAAAEDC7B8A76E5CE83BDCB3AFAAA68CD7C589F781D5C0285618C96C8055BFE16EF6B6AA4C86C3CF7559100A5D581C3AF17EE6237F266914C6450A105D8A"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "copyright": "Copyright 2014-2024 SourceGear, LLC",
+      "purl": "pkg:nuget/SQLitePCLRaw.bundle_e_sqlite3@2.1.13",
+      "externalReferences": [
+        {
+          "url": "https://github.com/ericsink/SQLitePCL.raw",
+          "type": "vcs"
+        }
+      ],
+      "properties": [
+        {
+          "name": "GOST:attack_surface",
+          "value": "indirect"
+        },
+        {
+          "name": "GOST:security_function",
+          "value": "no"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:nuget/SQLitePCLRaw.core@2.1.13",
+      "authors": [
+        {
+          "name": "Eric Sink"
+        }
+      ],
+      "name": "SQLitePCLRaw.core",
+      "version": "2.1.13",
+      "description": "SQLitePCL.raw is a Portable Class Library (PCL) for low-level (raw) access to SQLite.  This package does not provide an API which is friendly to app developers.  Rather, it provides an API which handles platform and configuration issues, upon which a friendlier API can be built.  In order to use this package, you will need to also add one of the SQLitePCLRaw.provider.* packages and call raw.SetProvider().  Convenience packages are named SQLitePCLRaw.bundle_*.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0CD8E19FB092ED60E7067ADC211FBA88A2D66602233318FFD579CF335DC8B9D146935223AB8D409BD7C14E26B22AEFF37C80524AD6EEBAFC807AB67C8D43F175"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "copyright": "Copyright 2014-2024 SourceGear, LLC",
+      "purl": "pkg:nuget/SQLitePCLRaw.core@2.1.13",
+      "externalReferences": [
+        {
+          "url": "https://github.com/ericsink/SQLitePCL.raw",
+          "type": "vcs"
+        }
+      ],
+      "properties": [
+        {
+          "name": "GOST:attack_surface",
+          "value": "indirect"
+        },
+        {
+          "name": "GOST:security_function",
+          "value": "no"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.13",
+      "authors": [
+        {
+          "name": "Eric Sink"
+        }
+      ],
+      "name": "SQLitePCLRaw.lib.e_sqlite3",
+      "version": "2.1.13",
+      "description": "SQLitePCLRaw is a Portable Class Library (PCL) for low-level (raw) access to SQLite",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "DAF6CF72B2F4D33D41C4029897DB8600F8435DD04F03E7FC74D34569159B8E58DB997EFE57EA6634B32D3DEF254E245D23393AE82B849BEA1BD3A8E89651123D"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "copyright": "Copyright 2014-2024 SourceGear, LLC",
+      "purl": "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.13",
+      "externalReferences": [
+        {
+          "url": "https://github.com/ericsink/SQLitePCL.raw",
+          "type": "vcs"
+        }
+      ],
+      "properties": [
+        {
+          "name": "GOST:attack_surface",
+          "value": "indirect"
+        },
+        {
+          "name": "GOST:security_function",
+          "value": "no"
+        },
+        {
+          "name": "task-register:sqlite-linux-x64-version",
+          "value": "3.53.3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:nuget/SQLitePCLRaw.provider.e_sqlite3@2.1.13",
+      "authors": [
+        {
+          "name": "Eric Sink"
+        }
+      ],
+      "name": "SQLitePCLRaw.provider.e_sqlite3",
+      "version": "2.1.13",
+      "description": "SQLitePCLRaw is a Portable Class Library (PCL) for low-level (raw) access to SQLite.  Packages named 'SQLitePCLRaw.provider.*' (like this one) are 'plugins' that allow SQLitePCLRaw.core to access the native SQLite library.  This provider does DllImport of 'e_sqlite3', the SQLite builds provided with SQLitePCLRaw.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "C3D74C078D2045E30BCCEC5F083BAF8D48544EE488F78E374361F1AE9F125BFBC81A1EAA3FC4E390E4D9F69E7D987E74369CD033B177861A7C300076A72F4DA3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "copyright": "Copyright 2014-2024 SourceGear, LLC",
+      "purl": "pkg:nuget/SQLitePCLRaw.provider.e_sqlite3@2.1.13",
+      "externalReferences": [
+        {
+          "url": "https://github.com/ericsink/SQLitePCL.raw",
+          "type": "vcs"
+        }
+      ],
+      "properties": [
+        {
+          "name": "GOST:attack_surface",
+          "value": "indirect"
+        },
+        {
+          "name": "GOST:security_function",
+          "value": "no"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:nuget/Dapper@2.1.100"
+    },
+    {
+      "ref": "pkg:nuget/Microsoft.Data.Sqlite.Core@10.0.15",
+      "dependsOn": [
+        "pkg:nuget/SQLitePCLRaw.core@2.1.13"
+      ]
+    },
+    {
+      "ref": "pkg:nuget/Microsoft.Data.Sqlite@10.0.15",
+      "dependsOn": [
+        "pkg:nuget/Microsoft.Data.Sqlite.Core@10.0.15",
+        "pkg:nuget/SQLitePCLRaw.bundle_e_sqlite3@2.1.13",
+        "pkg:nuget/SQLitePCLRaw.core@2.1.13"
+      ]
+    },
+    {
+      "ref": "pkg:nuget/SQLitePCLRaw.bundle_e_sqlite3@2.1.13",
+      "dependsOn": [
+        "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.13",
+        "pkg:nuget/SQLitePCLRaw.provider.e_sqlite3@2.1.13"
+      ]
+    },
+    {
+      "ref": "pkg:nuget/SQLitePCLRaw.core@2.1.13"
+    },
+    {
+      "ref": "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.13"
+    },
+    {
+      "ref": "pkg:nuget/SQLitePCLRaw.provider.e_sqlite3@2.1.13",
+      "dependsOn": [
+        "pkg:nuget/SQLitePCLRaw.core@2.1.13"
+      ]
+    },
+    {
+      "ref": "pkg:nuget/TaskRegister@1.0.0",
+      "dependsOn": [
+        "pkg:nuget/Dapper@2.1.100",
+        "pkg:nuget/Microsoft.Data.Sqlite@10.0.15"
+      ]
+    }
+  ]
+}

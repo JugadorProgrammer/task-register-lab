@@ -1,0 +1,63 @@
+{
+  "source": "https://api.osv.dev/v1/querybatch",
+  "queries": [
+    {
+      "package": {
+        "ecosystem": "NuGet",
+        "name": "Dapper"
+      },
+      "version": "2.1.100"
+    },
+    {
+      "package": {
+        "ecosystem": "NuGet",
+        "name": "Microsoft.Data.Sqlite"
+      },
+      "version": "10.0.15"
+    },
+    {
+      "package": {
+        "ecosystem": "NuGet",
+        "name": "Microsoft.Data.Sqlite.Core"
+      },
+      "version": "10.0.15"
+    },
+    {
+      "package": {
+        "ecosystem": "NuGet",
+        "name": "SQLitePCLRaw.bundle_e_sqlite3"
+      },
+      "version": "2.1.13"
+    },
+    {
+      "package": {
+        "ecosystem": "NuGet",
+        "name": "SQLitePCLRaw.core"
+      },
+      "version": "2.1.13"
+    },
+    {
+      "package": {
+        "ecosystem": "NuGet",
+        "name": "SQLitePCLRaw.lib.e_sqlite3"
+      },
+      "version": "2.1.13"
+    },
+    {
+      "package": {
+        "ecosystem": "NuGet",
+        "name": "SQLitePCLRaw.provider.e_sqlite3"
+      },
+      "version": "2.1.13"
+    }
+  ],
+  "results": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ]
+}

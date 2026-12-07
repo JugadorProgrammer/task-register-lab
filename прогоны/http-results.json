@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-07T08:28:34.307175+00:00",
+  "passed": 15,
+  "failed": 0,
+  "checks": [
+    {
+      "scenario": "Готовность API",
+      "method": "GET",
+      "path": "/health",
+      "expected": 200,
+      "observed": 200
+    },
+    {
+      "scenario": "Пустой реестр",
+      "method": "GET",
+      "path": "/tasks",
+      "expected": 200,
+      "observed": 200
+    },
+    {
+      "scenario": "Защитные заголовки JSON",
+      "method": "GET",
+      "path": "/tasks",
+      "expected": 200,
+      "observed": 200
+    },
+    {
+      "scenario": "Создание задачи",
+      "method": "POST",
+      "path": "/tasks",
+      "expected": 201,
+      "observed": 201
+    },
+    {
+      "scenario": "Чтение созданной задачи",
+      "method": "GET",
+      "path": "/tasks/d69d4c8d-2ade-4d17-8d54-45c8665809d9",
+      "expected": 200,
+      "observed": 200
+    },
+    {
+      "scenario": "Список после создания",
+      "method": "GET",
+      "path": "/tasks",
+      "expected": 200,
+      "observed": 200
+    },
+    {
+      "scenario": "Завершение задачи",
+      "method": "PUT",
+      "path": "/tasks/d69d4c8d-2ade-4d17-8d54-45c8665809d9/completion",
+      "expected": 200,
+      "observed": 200
+    },
+    {
+      "scenario": "Повторное завершение",
+      "method": "PUT",
+      "path": "/tasks/d69d4c8d-2ade-4d17-8d54-45c8665809d9/completion",
+      "expected": 200,
+      "observed": 200
+    },
+    {
+      "scenario": "Несуществующий идентификатор",
+      "method": "GET",
+      "path": "/tasks/00000000-0000-0000-0000-000000000000",
+      "expected": 404,
+      "observed": 404
+    },
+    {
+      "scenario": "Пустое название",
+      "method": "POST",
+      "path": "/tasks",
+      "expected": 400,
+      "observed": 400
+    },
+    {
+      "scenario": "Название из 120 символов",
+      "method": "POST",
+      "path": "/tasks",
+      "expected": 201,
+      "observed": 201
+    },
+    {
+      "scenario": "Название из 121 символа",
+      "method": "POST",
+      "path": "/tasks",
+      "expected": 400,
+      "observed": 400
+    },
+    {
+      "scenario": "Превышение лимита тела 4096 байт",
+      "method": "POST",
+      "path": "/tasks",
+      "expected": 413,
+      "observed": 413
+    },
+    {
+      "scenario": "Неподдерживаемый Content-Type",
+      "method": "POST",
+      "path": "/tasks",
+      "expected": 415,
+      "observed": 415
+    },
+    {
+      "scenario": "Сохранение задачи после перезапуска",
+      "method": "GET",
+      "path": "/tasks/d69d4c8d-2ade-4d17-8d54-45c8665809d9",
+      "expected": 200,
+      "observed": 200
+    }
+  ]
+}
