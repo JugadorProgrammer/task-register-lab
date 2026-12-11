@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07T08:28:34.307175+00:00",
-  "passed": 15,
+  "date": "2026-12-11T14:57:07.908579+00:00",
+  "passed": 17,
   "failed": 0,
   "checks": [
     {
@@ -34,7 +34,7 @@
     {
       "scenario": "Чтение созданной задачи",
       "method": "GET",
-      "path": "/tasks/d69d4c8d-2ade-4d17-8d54-45c8665809d9",
+      "path": "/tasks/a3ac7aef-d60f-4bfa-9208-a7446a07ac3c",
       "expected": 200,
       "observed": 200
     },
@@ -48,14 +48,28 @@
     {
       "scenario": "Завершение задачи",
       "method": "PUT",
-      "path": "/tasks/d69d4c8d-2ade-4d17-8d54-45c8665809d9/completion",
+      "path": "/tasks/a3ac7aef-d60f-4bfa-9208-a7446a07ac3c/completion",
       "expected": 200,
       "observed": 200
     },
     {
       "scenario": "Повторное завершение",
       "method": "PUT",
-      "path": "/tasks/d69d4c8d-2ade-4d17-8d54-45c8665809d9/completion",
+      "path": "/tasks/a3ac7aef-d60f-4bfa-9208-a7446a07ac3c/completion",
+      "expected": 200,
+      "observed": 200
+    },
+    {
+      "scenario": "Название с апострофами",
+      "method": "POST",
+      "path": "/tasks",
+      "expected": 201,
+      "observed": 201
+    },
+    {
+      "scenario": "Чтение названия с апострофами",
+      "method": "GET",
+      "path": "/tasks/d6fb0f0a-4814-4bb1-aac9-93fdc97185ec",
       "expected": 200,
       "observed": 200
     },
@@ -104,7 +118,7 @@
     {
       "scenario": "Сохранение задачи после перезапуска",
       "method": "GET",
-      "path": "/tasks/d69d4c8d-2ade-4d17-8d54-45c8665809d9",
+      "path": "/tasks/a3ac7aef-d60f-4bfa-9208-a7446a07ac3c",
       "expected": 200,
       "observed": 200
     }

@@ -1,7 +1,7 @@
-  TaskRegister -> /workspace/scratch/954d548544fe/dotnet-lab/01-Изделие/TaskRegister/bin/Release/net10.0/TaskRegister.dll
+  TaskRegister -> /workspace/scratch/954d548544fe/task-register-lab/01-Изделие/TaskRegister/bin/Release/net10.0/TaskRegister.dll
 
 Build succeeded.
     0 Warning(s)
     0 Error(s)
 
-Time Elapsed 00:00:03.37
+Time Elapsed 00:00:03.43

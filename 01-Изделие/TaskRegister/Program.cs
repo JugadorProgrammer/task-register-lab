@@ -1,4 +1,6 @@
-using TaskRegister;
+using TaskRegister.Api;
+using TaskRegister.Application;
+using TaskRegister.Infrastructure;
 
 var builder = WebApplication.CreateBuilder(args);
 var port = builder.Configuration.GetValue("TaskRegister:Port", 8080);
@@ -12,9 +14,13 @@ builder.WebHost.ConfigureKestrel(options =>
     options.Limits.MaxRequestBodySize = 4096;
 });
 builder.Services.AddProblemDetails();
-var store = new TaskStore(databasePath);
+builder.Services.AddSingleton(new SqliteConnectionFactory(databasePath));
+builder.Services.AddSingleton<SqliteDatabaseInitializer>();
+builder.Services.AddSingleton<ITaskRepository, SqliteTaskRepository>();
+builder.Services.AddSingleton<TaskService>();
 
 var app = builder.Build();
+app.Services.GetRequiredService<SqliteDatabaseInitializer>().Initialize();
 app.UseExceptionHandler();
 app.UseStatusCodePages();
 app.Use(async (context, next) =>
@@ -24,35 +30,5 @@ app.Use(async (context, next) =>
     await next(context);
 });
 
-app.MapGet("/health", () => TypedResults.Ok(new { status = "ok" }));
-app.MapGet("/tasks", () => TypedResults.Ok(store.List()));
-app.MapGet("/tasks/{id:guid}", IResult (Guid id) =>
-{
-    var task = store.Get(id);
-    return task is null ? TypedResults.NotFound() : TypedResults.Ok(task);
-});
-app.MapPost("/tasks", IResult (CreateTask input) =>
-{
-    var title = input.Title?.Trim();
-    if (string.IsNullOrEmpty(title) || title.EnumerateRunes().Count() > TaskStore.MaxTitleLength)
-    {
-        return TypedResults.ValidationProblem(new Dictionary<string, string[]>
-        {
-            ["title"] = ["Укажите название длиной от 1 до 120 символов."]
-        });
-    }
-
-    var task = store.Create(title);
-    return task is null
-        ? TypedResults.Conflict(new { error = "Достигнут лимит в 1000 задач." })
-        : TypedResults.Created($"/tasks/{task.Id:D}", task);
-});
-app.MapPut("/tasks/{id:guid}/completion", IResult (Guid id) =>
-{
-    var task = store.Complete(id);
-    return task is null ? TypedResults.NotFound() : TypedResults.Ok(task);
-});
-
+app.MapTaskEndpoints();
 await app.RunAsync();
-
-internal sealed record CreateTask(string? Title);

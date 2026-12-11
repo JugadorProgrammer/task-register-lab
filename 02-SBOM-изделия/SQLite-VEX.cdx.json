@@ -1,0 +1,294 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "serialNumber": "urn:uuid:361e55ae-149e-4a88-9c6d-6c1b56a00fa4",
+  "metadata": {
+    "timestamp": "2026-12-11T08:05:05+00:00",
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:nuget/TaskRegister@1.0.1",
+      "name": "TaskRegister",
+      "version": "1.0.1",
+      "purl": "pkg:nuget/TaskRegister@1.0.1",
+      "authors": [
+        {
+          "name": "Хомченков Илья Максимович"
+        }
+      ],
+      "description": "Реестр задач, HTTP API на ASP.NET Core с локальной базой SQLite.",
+      "properties": [
+        {
+          "name": "GOST:attack_surface",
+          "value": "yes"
+        },
+        {
+          "name": "GOST:security_function",
+          "value": "no"
+        },
+        {
+          "name": "task-register:target-framework",
+          "value": "net10.0"
+        },
+        {
+          "name": "task-register:dotnet-sdk",
+          "value": "10.0.405"
+        },
+        {
+          "name": "task-register:dotnet-runtime",
+          "value": "10.0.16"
+        },
+        {
+          "name": "GOST:source_langs",
+          "value": "C#"
+        }
+      ],
+      "supplier": {
+        "name": "Хомченков Илья Максимович"
+      }
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/sqlite@3.54.0?arch=x86_64&os=linux",
+      "name": "SQLite",
+      "version": "3.54.0",
+      "purl": "pkg:generic/sqlite@3.54.0?arch=x86_64&os=linux",
+      "cpe": "cpe:2.3:a:sqlite:sqlite:3.54.0:*:*:*:*:*:*:*",
+      "scope": "required",
+      "authors": [
+        {
+          "name": "SQLite project"
+        }
+      ],
+      "supplier": {
+        "name": "SQLite project"
+      },
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4dc77b4c5c49be108470ada98911a5db7af9be23e923fdc2d00e2b93f55d70ac"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Public Domain (SQLite)",
+            "url": "https://sqlite.org/copyright.html"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "GOST:attack_surface",
+          "value": "indirect"
+        },
+        {
+          "name": "GOST:security_function",
+          "value": "no"
+        },
+        {
+          "name": "GOST:source_langs",
+          "value": "C"
+        }
+      ]
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "id": "CVE-2022-31631",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-31631"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Относится к PHP PDO_SQLite. PHP и PDO отсутствуют в поставке."
+      },
+      "affects": [
+        {
+          "ref": "pkg:generic/sqlite@3.54.0?arch=x86_64&os=linux"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-119371",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119371"
+      },
+      "analysis": {
+        "state": "resolved",
+        "detail": "Исправление включено в SQLite 3.54.0 по бюллетеню SQLite. Версия нативной библиотеки подтверждена в сборке linux-x64."
+      },
+      "affects": [
+        {
+          "ref": "pkg:generic/sqlite@3.54.0?arch=x86_64&os=linux"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-119372",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119372"
+      },
+      "analysis": {
+        "state": "resolved",
+        "detail": "Исправление включено в SQLite 3.54.0 по бюллетеню SQLite. Версия нативной библиотеки подтверждена в сборке linux-x64."
+      },
+      "affects": [
+        {
+          "ref": "pkg:generic/sqlite@3.54.0?arch=x86_64&os=linux"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-119373",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119373"
+      },
+      "analysis": {
+        "state": "resolved",
+        "detail": "Исправление включено в SQLite 3.54.0 по бюллетеню SQLite. Версия нативной библиотеки подтверждена в сборке linux-x64."
+      },
+      "affects": [
+        {
+          "ref": "pkg:generic/sqlite@3.54.0?arch=x86_64&os=linux"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-119374",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119374"
+      },
+      "analysis": {
+        "state": "resolved",
+        "detail": "Исправление включено в SQLite 3.54.0 по бюллетеню SQLite. Версия нативной библиотеки подтверждена в сборке linux-x64."
+      },
+      "affects": [
+        {
+          "ref": "pkg:generic/sqlite@3.54.0?arch=x86_64&os=linux"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-119375",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119375"
+      },
+      "analysis": {
+        "state": "resolved",
+        "detail": "Исправление включено в SQLite 3.54.0 по бюллетеню SQLite. Версия нативной библиотеки подтверждена в сборке linux-x64."
+      },
+      "affects": [
+        {
+          "ref": "pkg:generic/sqlite@3.54.0?arch=x86_64&os=linux"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-119376",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119376"
+      },
+      "analysis": {
+        "state": "resolved",
+        "detail": "Исправление включено в SQLite 3.54.0 по бюллетеню SQLite. Версия нативной библиотеки подтверждена в сборке linux-x64."
+      },
+      "affects": [
+        {
+          "ref": "pkg:generic/sqlite@3.54.0?arch=x86_64&os=linux"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-119377",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119377"
+      },
+      "analysis": {
+        "state": "resolved",
+        "detail": "Исправление включено в SQLite 3.54.0 по бюллетеню SQLite. Версия нативной библиотеки подтверждена в сборке linux-x64."
+      },
+      "affects": [
+        {
+          "ref": "pkg:generic/sqlite@3.54.0?arch=x86_64&os=linux"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-119378",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119378"
+      },
+      "analysis": {
+        "state": "resolved",
+        "detail": "Исправление включено в SQLite 3.54.0 по бюллетеню SQLite. Версия нативной библиотеки подтверждена в сборке linux-x64."
+      },
+      "affects": [
+        {
+          "ref": "pkg:generic/sqlite@3.54.0?arch=x86_64&os=linux"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-119379",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119379"
+      },
+      "analysis": {
+        "state": "resolved",
+        "detail": "Исправление включено в SQLite 3.54.0 по бюллетеню SQLite. Версия нативной библиотеки подтверждена в сборке linux-x64."
+      },
+      "affects": [
+        {
+          "ref": "pkg:generic/sqlite@3.54.0?arch=x86_64&os=linux"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-119586",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119586"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Относится к команде .recover оболочки SQLite. Поставляется библиотека без CLI."
+      },
+      "affects": [
+        {
+          "ref": "pkg:generic/sqlite@3.54.0?arch=x86_64&os=linux"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-119591",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119591"
+      },
+      "analysis": {
+        "state": "resolved",
+        "detail": "Исправление включено в SQLite 3.54.0 по бюллетеню SQLite. Версия нативной библиотеки подтверждена в сборке linux-x64."
+      },
+      "affects": [
+        {
+          "ref": "pkg:generic/sqlite@3.54.0?arch=x86_64&os=linux"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-11T08:05:05+00:00",
+  "packages": [
+    {
+      "name": "Dapper",
+      "version": "2.1.100",
+      "nupkgSha512": "990ae1adf6a337143d37b723d2630c7a63c6421eccdd4fd4bfc418611f9b244e837d08233fdc754e0cc2f22f6771219d66e29327e1d679d7aa726420a16fde30",
+      "lockContentHash": "zKwgGfxkDIVLGU2WIsl57DwTgj17+fa5v0u2eiVMxU92GXN2fRIn2M8QMGtyGFrPSbVOYKgGFxAxEFL6CB9tTw==",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "Microsoft.Data.Sqlite",
+      "version": "10.0.15",
+      "nupkgSha512": "4e3fb3c061cac816ade2a424b548cbfec36015b36335a777680afd04e312514c5b55fc7f0e1ec7a738dca027343f1a0b7d79fc97abf115ae5326b2a70fb841e0",
+      "lockContentHash": "PtnNCUloQOLAXhB09id+0CL2c9yd+9/wi0QHCHPa+zrTKEJTdu07jlUgblFjorYhKnwcHN1VS0z75jN8vFruuQ==",
+      "license": "MIT"
+    },
+    {
+      "name": "Microsoft.Data.Sqlite.Core",
+      "version": "10.0.15",
+      "nupkgSha512": "78691ea2d0824e8c7a5cb1b9b38d8ab6c721265c664c99cf3f396676f23ca1cf10e1be1e2f8624bbc437f41b73434e3e7adcda5b7e186dda95b132f9cb9cdb18",
+      "lockContentHash": "mjDz/zleAF78J1KRN9FludN2bzbsMWoXYSLVcawADle7RBhZYpFZYivGRvbvlH/RtXT/gjO0yhG99tzdFiET+A==",
+      "license": "MIT"
+    },
+    {
+      "name": "SQLitePCLRaw.bundle_e_sqlite3",
+      "version": "2.1.13",
+      "nupkgSha512": "b1e7faaaedc7b8a76e5ce83bdcb3afaaa68cd7c589f781d5c0285618c96c8055bfe16ef6b6aa4c86c3cf7559100a5d581c3af17ee6237f266914c6450a105d8a",
+      "lockContentHash": "NlDixlC7uHmo+ojXRgkNvN0tQtVGpLDZ3x2OpgNj+G07VHh5cXSszFDrAiC4BpUiPwkcaeuQkMV9WQ123xVtmQ==",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "SQLitePCLRaw.core",
+      "version": "2.1.13",
+      "nupkgSha512": "0cd8e19fb092ed60e7067adc211fba88a2d66602233318ffd579cf335dc8b9d146935223ab8d409bd7c14e26b22aeff37c80524ad6eebafc807ab67c8d43f175",
+      "lockContentHash": "2joofoinuHBFs0nMX3nKuXgxpXryRkCOdM2Ua6HBqQLLy6IW+5f28ZI+HAvMyF8vG7XfNz/lwfBfE6V4juru8Q==",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "SQLitePCLRaw.lib.e_sqlite3",
+      "version": "2.1.14",
+      "nupkgSha512": "ea821cdad2dd3792458c7826e82b1afcd6ca31fcb6534cb0c3454de653bbbb92b474f0bc128e4cc0f8d92a91784072eb840169cbaec2071d4bb9702b95080327",
+      "lockContentHash": "h32f78UhMGzr3l2kO8t1+qp7ItqfbmyAFTLjBHqL13/kNeKOR6K6FhOQe/gOzlHnUSFAYNUt3JoVPAEjFRIB9g==",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "SQLitePCLRaw.provider.e_sqlite3",
+      "version": "2.1.13",
+      "nupkgSha512": "c3d74c078d2045e30bccec5f083baf8d48544ee488f78e374361f1ae9f125bfbc81a1eaa3fc4e390e4d9f69e7d987e74369cd033b177861a7c300076a72f4da3",
+      "lockContentHash": "ZU60dSqoSNRe49KcQDUmOVgdRtjITOssVXFtiISs+zJXDI4D2Sndwpn2NOtzDQNPu0ZAvpoLPQ+GLKv6iEZn8Q==",
+      "license": "Apache-2.0"
+    }
+  ]
+}

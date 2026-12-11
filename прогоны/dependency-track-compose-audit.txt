@@ -1,0 +1,45 @@
+http://localhost:8082/projects/01f2c3fc-340e-467f-ab6c-3525a7625a53/findings
+Dashboard
+PORTFOLIO
+Projects
+Components
+Vulnerabilities
+Licenses
+Tags
+GLOBAL AUDIT
+Vulnerability Audit
+Policy Violation Audit
+ADMINISTRATION
+Policy Management
+Administration
+Home
+Projects
+TaskRegister ▸ 1.0.1
+TaskRegister
+1.0.1
+0
+0
+0
+0
+0
+View Details
+Overview
+Components 8
+Services 0
+Dependency Graph 1
+Audit Vulnerabilities 00
+Exploit Predictions 0
+Policy Violations 0000
+Apply VEX Export VEX Export VDR Reanalyze
+Show suppressed findings
+Component
+Version
+Group
+Vulnerability
+Severity
+Analyzer
+Attributed On
+Analysis
+Suppressed
+No matching records found
+Dependency-Track  v4.14.6

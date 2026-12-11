@@ -1,5 +1,6 @@
 {
   "source": "https://api.osv.dev/v1/querybatch",
+  "date": "2026-12-11T08:05:05+00:00",
   "queries": [
     {
       "package": {
@@ -14,6 +15,13 @@
         "name": "Microsoft.Data.Sqlite"
       },
       "version": "10.0.15"
+    },
+    {
+      "package": {
+        "ecosystem": "NuGet",
+        "name": "SQLitePCLRaw.lib.e_sqlite3"
+      },
+      "version": "2.1.14"
     },
     {
       "package": {
@@ -33,13 +41,6 @@
       "package": {
         "ecosystem": "NuGet",
         "name": "SQLitePCLRaw.core"
-      },
-      "version": "2.1.13"
-    },
-    {
-      "package": {
-        "ecosystem": "NuGet",
-        "name": "SQLitePCLRaw.lib.e_sqlite3"
       },
       "version": "2.1.13"
     },

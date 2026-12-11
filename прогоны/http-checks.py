@@ -86,6 +86,11 @@ def run_checks(dotnet, assembly):
                 check('Список после создания', 'GET', '/tasks', 200, matches=lambda data, h: data == [created])
                 check('Завершение задачи', 'PUT', item + '/completion', 200, matches=lambda data, h: data['done'] is True)
                 check('Повторное завершение', 'PUT', item + '/completion', 200, matches=lambda data, h: data['done'] is True)
+                title_with_quotes = "Сверить файл 'tasks.db'"
+                quoted, quoted_headers = check('Название с апострофами', 'POST', '/tasks', 201,
+                    {'title': title_with_quotes}, matches=lambda data, h: data['title'] == title_with_quotes)
+                check('Чтение названия с апострофами', 'GET', quoted_headers['Location'], 200,
+                    matches=lambda data, h: data == quoted)
                 check('Несуществующий идентификатор', 'GET', '/tasks/00000000-0000-0000-0000-000000000000', 404)
                 check('Пустое название', 'POST', '/tasks', 400, {'title': '  '})
                 check('Название из 120 символов', 'POST', '/tasks', 201, {'title': 'Д' * 120},

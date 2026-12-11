@@ -1,36 +1,25 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:351fe8e3-c9b4-4e8f-934a-232c4a354209",
+  "serialNumber": "urn:uuid:2c7e12a4-8199-4d30-8e43-f84882958242",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-07T08:26:23Z",
+    "timestamp": "2026-12-11T08:05:05+00:00",
     "tools": {
       "components": [
         {
           "type": "application",
-          "authors": [
-            {
-              "name": "CycloneDX"
-            }
-          ],
-          "name": "CycloneDX module for .NET",
-          "version": "6.3.2.0",
-          "externalReferences": [
-            {
-              "url": "https://github.com/CycloneDX/cyclonedx-dotnet",
-              "type": "website"
-            }
-          ]
+          "name": "NuGet",
+          "description": "Граф разрешённых пакетов и метаданные архивов"
         }
       ]
     },
     "component": {
       "type": "application",
-      "bom-ref": "pkg:nuget/TaskRegister@1.0.0",
+      "bom-ref": "pkg:nuget/TaskRegister@1.0.1",
       "name": "TaskRegister",
-      "version": "1.0.0",
-      "purl": "pkg:nuget/TaskRegister@1.0.0",
+      "version": "1.0.1",
+      "purl": "pkg:nuget/TaskRegister@1.0.1",
       "authors": [
         {
           "name": "Хомченков Илья Максимович"
@@ -44,7 +33,7 @@
         },
         {
           "name": "GOST:security_function",
-          "value": "yes"
+          "value": "no"
         },
         {
           "name": "task-register:target-framework",
@@ -52,13 +41,20 @@
         },
         {
           "name": "task-register:dotnet-sdk",
-          "value": "10.0.404"
+          "value": "10.0.405"
         },
         {
           "name": "task-register:dotnet-runtime",
-          "value": "10.0.15"
+          "value": "10.0.16"
+        },
+        {
+          "name": "GOST:source_langs",
+          "value": "C#"
         }
-      ]
+      ],
+      "supplier": {
+        "name": "Хомченков Илья Максимович"
+      }
     },
     "authors": [
       {
@@ -82,7 +78,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "990AE1ADF6A337143D37B723D2630C7A63C6421ECCDD4FD4BFC418611F9B244E837D08233FDC754E0CC2F22F6771219D66E29327E1D679D7AA726420A16FDE30"
+          "content": "990ae1adf6a337143d37b723d2630c7a63c6421eccdd4fd4bfc418611f9b244e837d08233fdc754e0cc2f22f6771219d66e29327e1d679d7aa726420a16fde30"
         }
       ],
       "licenses": [
@@ -112,8 +108,15 @@
         {
           "name": "GOST:security_function",
           "value": "no"
+        },
+        {
+          "name": "GOST:source_langs",
+          "value": "C#"
         }
-      ]
+      ],
+      "supplier": {
+        "name": "Dapper"
+      }
     },
     {
       "type": "library",
@@ -130,7 +133,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "4E3FB3C061CAC816ADE2A424B548CBFEC36015B36335A777680AFD04E312514C5B55FC7F0E1EC7A738DCA027343F1A0B7D79FC97ABF115AE5326B2A70FB841E0"
+          "content": "4e3fb3c061cac816ade2a424b548cbfec36015b36335a777680afd04e312514c5b55fc7f0e1ec7a738dca027343f1a0b7d79fc97abf115ae5326b2a70fb841e0"
         }
       ],
       "licenses": [
@@ -160,8 +163,15 @@
         {
           "name": "GOST:security_function",
           "value": "no"
+        },
+        {
+          "name": "GOST:source_langs",
+          "value": "C#"
         }
-      ]
+      ],
+      "supplier": {
+        "name": "Microsoft"
+      }
     },
     {
       "type": "library",
@@ -178,7 +188,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "78691EA2D0824E8C7A5CB1B9B38D8AB6C721265C664C99CF3F396676F23CA1CF10E1BE1E2F8624BBC437F41B73434E3E7ADCDA5B7E186DDA95B132F9CB9CDB18"
+          "content": "78691ea2d0824e8c7a5cb1b9b38d8ab6c721265c664c99cf3f396676f23ca1cf10e1be1e2f8624bbc437f41b73434e3e7adcda5b7e186dda95b132f9cb9cdb18"
         }
       ],
       "licenses": [
@@ -208,8 +218,15 @@
         {
           "name": "GOST:security_function",
           "value": "no"
+        },
+        {
+          "name": "GOST:source_langs",
+          "value": "C#"
         }
-      ]
+      ],
+      "supplier": {
+        "name": "Microsoft"
+      }
     },
     {
       "type": "library",
@@ -226,7 +243,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "B1E7FAAAEDC7B8A76E5CE83BDCB3AFAAA68CD7C589F781D5C0285618C96C8055BFE16EF6B6AA4C86C3CF7559100A5D581C3AF17EE6237F266914C6450A105D8A"
+          "content": "b1e7faaaedc7b8a76e5ce83bdcb3afaaa68cd7c589f781d5c0285618c96c8055bfe16ef6b6aa4c86c3cf7559100a5d581c3af17ee6237f266914c6450a105d8a"
         }
       ],
       "licenses": [
@@ -252,8 +269,15 @@
         {
           "name": "GOST:security_function",
           "value": "no"
+        },
+        {
+          "name": "GOST:source_langs",
+          "value": "C#"
         }
-      ]
+      ],
+      "supplier": {
+        "name": "SQLitePCLRaw"
+      }
     },
     {
       "type": "library",
@@ -270,7 +294,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "0CD8E19FB092ED60E7067ADC211FBA88A2D66602233318FFD579CF335DC8B9D146935223AB8D409BD7C14E26B22AEFF37C80524AD6EEBAFC807AB67C8D43F175"
+          "content": "0cd8e19fb092ed60e7067adc211fba88a2d66602233318ffd579cf335dc8b9d146935223ab8d409bd7c14e26b22aeff37c80524ad6eebafc807ab67c8d43f175"
         }
       ],
       "licenses": [
@@ -296,25 +320,32 @@
         {
           "name": "GOST:security_function",
           "value": "no"
+        },
+        {
+          "name": "GOST:source_langs",
+          "value": "C#"
         }
-      ]
+      ],
+      "supplier": {
+        "name": "SQLitePCLRaw"
+      }
     },
     {
       "type": "library",
-      "bom-ref": "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.13",
+      "bom-ref": "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.14",
       "authors": [
         {
           "name": "Eric Sink"
         }
       ],
       "name": "SQLitePCLRaw.lib.e_sqlite3",
-      "version": "2.1.13",
+      "version": "2.1.14",
       "description": "SQLitePCLRaw is a Portable Class Library (PCL) for low-level (raw) access to SQLite",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "DAF6CF72B2F4D33D41C4029897DB8600F8435DD04F03E7FC74D34569159B8E58DB997EFE57EA6634B32D3DEF254E245D23393AE82B849BEA1BD3A8E89651123D"
+          "content": "ea821cdad2dd3792458c7826e82b1afcd6ca31fcb6534cb0c3454de653bbbb92b474f0bc128e4cc0f8d92a91784072eb840169cbaec2071d4bb9702b95080327"
         }
       ],
       "licenses": [
@@ -325,7 +356,7 @@
         }
       ],
       "copyright": "Copyright 2014-2024 SourceGear, LLC",
-      "purl": "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.13",
+      "purl": "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.14",
       "externalReferences": [
         {
           "url": "https://github.com/ericsink/SQLitePCL.raw",
@@ -342,10 +373,13 @@
           "value": "no"
         },
         {
-          "name": "task-register:sqlite-linux-x64-version",
-          "value": "3.53.3"
+          "name": "GOST:source_langs",
+          "value": "C"
         }
-      ]
+      ],
+      "supplier": {
+        "name": "SQLitePCLRaw"
+      }
     },
     {
       "type": "library",
@@ -362,7 +396,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "C3D74C078D2045E30BCCEC5F083BAF8D48544EE488F78E374361F1AE9F125BFBC81A1EAA3FC4E390E4D9F69E7D987E74369CD033B177861A7C300076A72F4DA3"
+          "content": "c3d74c078d2045e30bccec5f083baf8d48544ee488f78e374361f1ae9f125bfbc81a1eaa3fc4e390e4d9f69e7d987e74369cd033b177861a7c300076a72f4da3"
         }
       ],
       "licenses": [
@@ -388,19 +422,74 @@
         {
           "name": "GOST:security_function",
           "value": "no"
+        },
+        {
+          "name": "GOST:source_langs",
+          "value": "C#"
+        }
+      ],
+      "supplier": {
+        "name": "SQLitePCLRaw"
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/sqlite@3.54.0?arch=x86_64&os=linux",
+      "name": "SQLite",
+      "version": "3.54.0",
+      "purl": "pkg:generic/sqlite@3.54.0?arch=x86_64&os=linux",
+      "cpe": "cpe:2.3:a:sqlite:sqlite:3.54.0:*:*:*:*:*:*:*",
+      "scope": "required",
+      "authors": [
+        {
+          "name": "SQLite project"
+        }
+      ],
+      "supplier": {
+        "name": "SQLite project"
+      },
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4dc77b4c5c49be108470ada98911a5db7af9be23e923fdc2d00e2b93f55d70ac"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Public Domain (SQLite)",
+            "url": "https://sqlite.org/copyright.html"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "GOST:attack_surface",
+          "value": "indirect"
+        },
+        {
+          "name": "GOST:security_function",
+          "value": "no"
+        },
+        {
+          "name": "GOST:source_langs",
+          "value": "C"
         }
       ]
     }
   ],
   "dependencies": [
     {
-      "ref": "pkg:nuget/Dapper@2.1.100"
+      "ref": "pkg:nuget/TaskRegister@1.0.1",
+      "dependsOn": [
+        "pkg:nuget/Dapper@2.1.100",
+        "pkg:nuget/Microsoft.Data.Sqlite@10.0.15",
+        "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.14"
+      ]
     },
     {
-      "ref": "pkg:nuget/Microsoft.Data.Sqlite.Core@10.0.15",
-      "dependsOn": [
-        "pkg:nuget/SQLitePCLRaw.core@2.1.13"
-      ]
+      "ref": "pkg:nuget/Dapper@2.1.100",
+      "dependsOn": []
     },
     {
       "ref": "pkg:nuget/Microsoft.Data.Sqlite@10.0.15",
@@ -411,17 +500,27 @@
       ]
     },
     {
+      "ref": "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.14",
+      "dependsOn": [
+        "pkg:generic/sqlite@3.54.0?arch=x86_64&os=linux"
+      ]
+    },
+    {
+      "ref": "pkg:nuget/Microsoft.Data.Sqlite.Core@10.0.15",
+      "dependsOn": [
+        "pkg:nuget/SQLitePCLRaw.core@2.1.13"
+      ]
+    },
+    {
       "ref": "pkg:nuget/SQLitePCLRaw.bundle_e_sqlite3@2.1.13",
       "dependsOn": [
-        "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.13",
+        "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.14",
         "pkg:nuget/SQLitePCLRaw.provider.e_sqlite3@2.1.13"
       ]
     },
     {
-      "ref": "pkg:nuget/SQLitePCLRaw.core@2.1.13"
-    },
-    {
-      "ref": "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.13"
+      "ref": "pkg:nuget/SQLitePCLRaw.core@2.1.13",
+      "dependsOn": []
     },
     {
       "ref": "pkg:nuget/SQLitePCLRaw.provider.e_sqlite3@2.1.13",
@@ -430,11 +529,8 @@
       ]
     },
     {
-      "ref": "pkg:nuget/TaskRegister@1.0.0",
-      "dependsOn": [
-        "pkg:nuget/Dapper@2.1.100",
-        "pkg:nuget/Microsoft.Data.Sqlite@10.0.15"
-      ]
+      "ref": "pkg:generic/sqlite@3.54.0?arch=x86_64&os=linux",
+      "dependsOn": []
     }
   ]
 }

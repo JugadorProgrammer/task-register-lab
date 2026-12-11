@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-11T15:08:50.980328+00:00",
+  "project": "TaskRegister",
+  "version": "1.0.1",
+  "componentCount": 8,
+  "reportedFindings": 0,
+  "analysisSourceSynchronizationVerified": false,
+  "compose": {
+    "services": [
+      {
+        "Service": "apiserver",
+        "Image": "dependencytrack/apiserver:4.14.6",
+        "State": "running",
+        "Health": "unhealthy",
+        "Publishers": [
+          {
+            "URL": "127.0.0.1",
+            "TargetPort": 8080,
+            "PublishedPort": 8081,
+            "Protocol": "tcp"
+          }
+        ]
+      },
+      {
+        "Service": "database",
+        "Image": "postgres:17.12",
+        "State": "running",
+        "Health": "healthy",
+        "Publishers": [
+          {
+            "URL": "",
+            "TargetPort": 5432,
+            "PublishedPort": 0,
+            "Protocol": "tcp"
+          }
+        ]
+      },
+      {
+        "Service": "frontend",
+        "Image": "dependencytrack/frontend:4.14.6",
+        "State": "running",
+        "Health": "",
+        "Publishers": [
+          {
+            "URL": "127.0.0.1",
+            "TargetPort": 8080,
+            "PublishedPort": 8082,
+            "Protocol": "tcp"
+          }
+        ]
+      }
+    ],
+    "configSha256": "9d3c7007d2aa8516f4c94a6663b103681e2e65f88b9bb36afc3f57cf4eb21b94"
+  },
+  "sbomSha256": "5f6816a5a9a11e86176ee030bb9702f54907ab5f1a95b6615d71a12e4f1f5a36",
+  "components": [
+    {
+      "name": "Dapper",
+      "version": "2.1.100",
+      "purl": "pkg:nuget/Dapper@2.1.100",
+      "resolvedLicense": {
+        "uuid": "3cbe5738-581a-4f3b-8c17-15e11fbe1279",
+        "name": "Apache License 2.0",
+        "licenseId": "Apache-2.0",
+        "isOsiApproved": true,
+        "isFsfLibre": true,
+        "isDeprecatedLicenseId": false,
+        "isCustomLicense": false
+      }
+    },
+    {
+      "name": "Microsoft.Data.Sqlite",
+      "version": "10.0.15",
+      "purl": "pkg:nuget/Microsoft.Data.Sqlite@10.0.15",
+      "resolvedLicense": {
+        "uuid": "2d753023-75c5-444d-9095-aeaffb08a693",
+        "name": "MIT License",
+        "licenseId": "MIT",
+        "isOsiApproved": true,
+        "isFsfLibre": true,
+        "isDeprecatedLicenseId": false,
+        "isCustomLicense": false
+      }
+    },
+    {
+      "name": "Microsoft.Data.Sqlite.Core",
+      "version": "10.0.15",
+      "purl": "pkg:nuget/Microsoft.Data.Sqlite.Core@10.0.15",
+      "resolvedLicense": {
+        "uuid": "2d753023-75c5-444d-9095-aeaffb08a693",
+        "name": "MIT License",
+        "licenseId": "MIT",
+        "isOsiApproved": true,
+        "isFsfLibre": true,
+        "isDeprecatedLicenseId": false,
+        "isCustomLicense": false
+      }
+    },
+    {
+      "name": "SQLite",
+      "version": "3.54.0",
+      "purl": "pkg:generic/sqlite@3.54.0?arch=x86_64&os=linux",
+      "license": "Public Domain (SQLite)"
+    },
+    {
+      "name": "SQLitePCLRaw.bundle_e_sqlite3",
+      "version": "2.1.13",
+      "purl": "pkg:nuget/SQLitePCLRaw.bundle_e_sqlite3@2.1.13",
+      "resolvedLicense": {
+        "uuid": "3cbe5738-581a-4f3b-8c17-15e11fbe1279",
+        "name": "Apache License 2.0",
+        "licenseId": "Apache-2.0",
+        "isOsiApproved": true,
+        "isFsfLibre": true,
+        "isDeprecatedLicenseId": false,
+        "isCustomLicense": false
+      }
+    },
+    {
+      "name": "SQLitePCLRaw.core",
+      "version": "2.1.13",
+      "purl": "pkg:nuget/SQLitePCLRaw.core@2.1.13",
+      "resolvedLicense": {
+        "uuid": "3cbe5738-581a-4f3b-8c17-15e11fbe1279",
+        "name": "Apache License 2.0",
+        "licenseId": "Apache-2.0",
+        "isOsiApproved": true,
+        "isFsfLibre": true,
+        "isDeprecatedLicenseId": false,
+        "isCustomLicense": false
+      }
+    },
+    {
+      "name": "SQLitePCLRaw.lib.e_sqlite3",
+      "version": "2.1.14",
+      "purl": "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.14",
+      "resolvedLicense": {
+        "uuid": "3cbe5738-581a-4f3b-8c17-15e11fbe1279",
+        "name": "Apache License 2.0",
+        "licenseId": "Apache-2.0",
+        "isOsiApproved": true,
+        "isFsfLibre": true,
+        "isDeprecatedLicenseId": false,
+        "isCustomLicense": false
+      }
+    },
+    {
+      "name": "SQLitePCLRaw.provider.e_sqlite3",
+      "version": "2.1.13",
+      "purl": "pkg:nuget/SQLitePCLRaw.provider.e_sqlite3@2.1.13",
+      "resolvedLicense": {
+        "uuid": "3cbe5738-581a-4f3b-8c17-15e11fbe1279",
+        "name": "Apache License 2.0",
+        "licenseId": "Apache-2.0",
+        "isOsiApproved": true,
+        "isFsfLibre": true,
+        "isDeprecatedLicenseId": false,
+        "isCustomLicense": false
+      }
+    }
+  ]
+}

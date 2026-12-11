@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-11T14:57:08.648679+00:00",
+  "title_round_trip": {
+    "title": "Сверить файл 'tasks.db'",
+    "create_status": 201,
+    "read_status": 200,
+    "title_from_sqlite": "Сверить файл 'tasks.db'",
+    "matched": true
+  },
+  "capacity": {
+    "count_before": 999,
+    "parallel_requests": 4,
+    "statuses": [
+      201,
+      409,
+      409,
+      409
+    ],
+    "count_after": 1000
+  }
+}
